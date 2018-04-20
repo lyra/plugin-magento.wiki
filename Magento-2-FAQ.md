@@ -7,4 +7,7 @@ You can do so :
 1. Edit file `app/code/Lyranetwork/Payzen/Model/Method/Payzen.php`.
 2. Add code below to getFormFields() function before code `$paramsToLog = $this->payzenRequest->getRequestFieldsArray(true);` for example : 
 
-`$this->payzenRequest->addExtInfo('param_name', 'param value');  // param_name without vads_ext_info_ prefix`
+`
+/* param_name without vads_ext_info_ prefix */
+$this->payzenRequest->addExtInfo('param_name', 'param value'); 
+`
