@@ -5,9 +5,8 @@ This is a technical FAQ arround PayZen payment plugin for Magento 2. It tries to
 
 You can do so :
 1. Edit file `app/code/Lyranetwork/Payzen/Model/Method/Payzen.php`.
-2. Add code below to getFormFields() function before code `$paramsToLog = $this->payzenRequest->getRequestFieldsArray(true);` for example : 
+2. Add code below to getFormFields() function before code _$paramsToLog = $this->payzenRequest->getRequestFieldsArray(true);_ for example : 
 
-`
-/* param_name without vads_ext_info_ prefix */
-$this->payzenRequest->addExtInfo('param_name', 'param value'); 
-`
+     `$this->payzenRequest->addExtInfo('param_name', 'param value'); // param_name without vads_ext_info_ prefix`
+
+***
